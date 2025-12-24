@@ -13,16 +13,6 @@ while operacion not in operaciones_posibles:
     print("Opcion invalida. Elige una opción correcta.")
     operacion = str(input("Elige una operación: ['+', '-', '*', '/' ]: "))
 
-
-# if operacion == "+":
-#     resultado = numero1 + numero2
-# elif operacion == "-":
-#     resultado = numero1 - numero2
-# elif operacion == "*":
-#     resultado = numero1 * numero2
-# elif operacion == "/":
-#     resultado = numero1 / numero2
-
 try:
     resultado = eval(f"{numero1} {operacion} {numero2}")
 except ZeroDivisionError:
